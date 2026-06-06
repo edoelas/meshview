@@ -1,0 +1,4 @@
+_tools/
+bin/
+*.exe
+*.dll
